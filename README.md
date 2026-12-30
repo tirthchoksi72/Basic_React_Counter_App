@@ -1,5 +1,8 @@
 # Basic React Counter App
 
+> 📦 **Migrated from [@Tirthchoksi22](https://github.com/Tirthchoksi22/Basic_React_Counter_App)**: this is my own project, moved here from my original GitHub account. I lost access to that account after losing its security credentials (2FA/recovery), so I've moved all my repositories to this new account, [@tirthchoksi72](https://github.com/tirthchoksi72). The full commit history is preserved, and you can compare it with the original repo.
+
+
 A small React app for practising state with the `useState` hook. Two buttons move a counter up and down, and it stays between **0 and 20**.
 
 ## Features
